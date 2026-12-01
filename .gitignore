@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+
+# Job outputs
+/outputs/
+/logs/
+/wandb/
+
+# Local only, not published
+/PROPOSAL.md
+/results/
+/assets/
+/NLP_Project_Proposal*.pdf
+/jobs/env.local.sh
